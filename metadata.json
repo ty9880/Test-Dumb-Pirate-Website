@@ -1,0 +1,5 @@
+{
+  "name": "The Jolly Roger",
+  "description": "A pirate-themed landing page for a website project hosted on Google Cloud Run.",
+  "requestFramePermissions": []
+}
